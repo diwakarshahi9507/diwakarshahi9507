@@ -1,5 +1,7 @@
 <div align="center">
 
+![Animated profile header](https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:6DB33F&height=160&section=header&text=Java%20Backend%20Developer&fontSize=34&fontColor=ffffff&animation=fadeIn)
+
 # Hi, I'm Diwakar Kumar 👋
 
 ### Java Backend Developer | Spring Boot · Spring AI · REST APIs
@@ -87,5 +89,7 @@ Worked across 3+ backend modules in a live Java codebase and fixed 10+ defects t
 <div align="center">
 
 💬 **Let's connect:** [diwarkumar9507@gmail.com](mailto:diwarkumar9507@gmail.com) · [GitHub](https://github.com/diwakarshahi9507)
+
+![Animated footer](https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,100:2F80ED&height=100&section=footer&animation=fadeIn)
 
 </div>
