@@ -2,9 +2,9 @@
 
 # Hi, I'm Diwakar Kumar 👋
 
-### Java Backend Developer | Spring Boot · REST APIs · PostgreSQL
+### Java Backend Developer | Spring Boot · Spring AI · REST APIs
 
-Building secure, maintainable backend services and learning by shipping real projects.
+I build secure, reliable backend services with Java and Spring—and use AI tools thoughtfully to code, debug, test, and keep learning.
 
 [![Email](https://img.shields.io/badge/Email-Contact%20me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwarkumar9507@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-diwakarshahi9507-181717?style=for-the-badge&logo=github)](https://github.com/diwakarshahi9507)
@@ -15,11 +15,12 @@ Building secure, maintainable backend services and learning by shipping real pro
 
 ## About me
 
-- 🎓 MCA candidate at **Galgotias University** (2024–2026)
-- 💼 Completed a **4-month Java Developer internship**, contributing to production backend modules
-- 🔐 Interested in secure APIs, authentication, and reliable data-driven services
-- 🧪 I value clean architecture, meaningful tests, and thoughtful code reviews
-- 🎯 Currently seeking a **Java Backend Developer** opportunity
+- 🎓 Master of Computer Applications student at **Galgotias University** (2024–2026)
+- 💼 **4 months of Java Developer internship experience** on production backend modules
+- 🔐 Focused on secure REST APIs, JWT authentication, and maintainable service architecture
+- 🤖 Familiar with **Spring AI, LLM APIs, prompt engineering, and RAG fundamentals**
+- 🧪 I write and test code with JUnit and Mockito, and review AI-assisted changes before committing
+- 🎯 Seeking a **Java Backend Developer** role
 
 ## Tech stack
 
@@ -32,6 +33,7 @@ Building secure, maintainable backend services and learning by shipping real pro
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
 
 **Data, testing & tools**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -41,32 +43,42 @@ Building secure, maintainable backend services and learning by shipping real pro
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+**AI tools I use**  
+ChatGPT · Claude · GitHub Copilot · Gemini
+
+I use these tools for coding, debugging, test scaffolding, and learning. AI-generated changes are reviewed and tested before I commit them.
+
 ## Featured project
 
 ### [Smart Job Application Automation System](https://github.com/diwakarshahi9507/Smart-Job-Application-Automation)
 
 A Spring Boot application for organizing job applications and automating recruiter outreach.
 
-- Imports and validates recruiter data from Excel, including duplicate detection
-- Sends personalized emails with resume attachments and tracks application status
-- Secures APIs with JWT authentication, BCrypt password hashing, and role-based access
-- Uses Spring Data JPA, PostgreSQL, layered architecture, JUnit, and Mockito
+- Imports recruiter data from Excel, validates email formats, and detects duplicates across 100+ records
+- Sends personalized HTML emails with resume attachments and tracks application status
+- Secures APIs with JWT authentication, BCrypt password hashing, and role-based access control
+- Uses Spring Data JPA, PostgreSQL, layered architecture, JUnit, Mockito, and Docker
 
 ### E-Commerce Backend Application
 
-Built a Spring Boot REST API for product browsing, category filtering, cart management, and order placement, with role-based access control, DTO validation, pagination, exception handling, and Swagger/OpenAPI documentation.
+A Spring Boot REST API for product browsing, category filtering, cart management, and order placement.
+
+- Developed 6+ REST endpoints and modeled core user, product, category, cart, and order entities
+- Enforced role-based access, including four admin-only product and category operations
+- Added DTOs, validation, pagination, global exception handling, and Swagger/OpenAPI documentation
+- Tested services with JUnit and Mockito, and packaged the application with Docker
 
 ## Experience
 
 **Java Developer Intern · Arun World Journey**  
 *August 2025 – November 2025 · New Delhi*
 
-Worked across backend modules in a production Java codebase, fixed 10+ defects through debugging and root-cause analysis, and collaborated with senior developers through Git branches, pull requests, and code reviews.
+Worked across 3+ backend modules in a live Java codebase and fixed 10+ defects through log analysis and root-cause debugging. Collaborated with four senior developers using Git branches, pull requests, and peer reviews. Used AI tools to investigate errors and scaffold tests, then verified and reviewed the resulting code before committing.
 
 ## Education
 
-- **Master of Computer Applications** · Galgotias University · 2024–2026
-- **B.Sc. Electronics (Hons.)** · Patliputra University · 2021–2024
+- **Master of Computer Applications (MCA)** · Galgotias University · September 2024 – July 2026
+- **B.Sc. Electronics (Hons.)** · Patliputra University · August 2021 – July 2024
 
 ---
 
