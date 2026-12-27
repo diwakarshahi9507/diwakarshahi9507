@@ -4,6 +4,8 @@
 
 ### Java Backend Developer | Spring Boot · Spring AI · REST APIs
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=2F80ED&center=true&vCenter=true&width=600&lines=Building+secure+REST+APIs;Java+%7C+Spring+Boot+%7C+Spring+AI;Backend+developer+who+keeps+learning)](https://github.com/diwakarshahi9507)
+
 I build secure, reliable backend services with Java and Spring—and use AI tools thoughtfully to code, debug, test, and keep learning.
 
 [![Email](https://img.shields.io/badge/Email-Contact%20me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwarkumar9507@gmail.com)
